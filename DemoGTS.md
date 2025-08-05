@@ -1,8 +1,8 @@
 # Introduction
 
-DemoBattleApi is an exciting sidemod for Forge that expands the functionality of Pixelmon by allowing players to participate in competitive battles within configurable arenas. This system not only automatically assigns points to players based on their performance but also implements a ranking system that highlights the best combatants.
-
-With this sidemod, administrators can create customized arenas, define specific rules for each battle (such as bans on certain Pokémon, moves, or items), and manage a ranking system that promotes balanced matchups between players of similar levels.
+DemoGTS is an exciting sidemod for FORGE that expands the functionality of Pixelmon and items by allowing players to buy and sell Pokémon/Items using a fully integrated in-game GTS system.
+With this system, players can list their Pokémon/Items for sale, set custom prices, and browse offers posted by other trainers — all from an intuitive and easy-to-use interface.
+With DemoGTS, your Pixelmon server’s economy will reach a new level, promoting fair trade and player interaction.
 
 
 # First Install
