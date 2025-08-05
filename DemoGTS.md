@@ -1,7 +1,5 @@
 # Introduction
 
-## INFO
-
 DemoBattleApi is an exciting sidemod for Forge that expands the functionality of Pixelmon by allowing players to participate in competitive battles within configurable arenas. This system not only automatically assigns points to players based on their performance but also implements a ranking system that highlights the best combatants.
 
 With this sidemod, administrators can create customized arenas, define specific rules for each battle (such as bans on certain Pokémon, moves, or items), and manage a ranking system that promotes balanced matchups between players of similar levels.
